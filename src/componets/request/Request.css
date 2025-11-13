@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700&display=swap");
+
+.page-contain {
+  margin-top: 5%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #e7f3f1;
+  padding: 2em;
+  font-family: "Open Sans", sans-serif;
+}
+
+.data-card {
+  display: flex;
+  flex-direction: column;
+  max-width: 20.75em;
+  height: 27.7em;
+  overflow: hidden;
+  border-radius: 0.5em;
+  background: rgb(59, 234, 112);
+  margin: 1em;
+  padding: 2.75em 2.5em;
+  box-shadow: 0 1.5em 2.5em -0.5em rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.45s ease,
+    background 0.45s ease;
+}
+.data-card h3 {
+  color: #2e3c40;
+  font-size: 2em;
+  align-items: center;
+  display: flex;
+  font-weight: 600;
+  line-height: 1;
+  padding-bottom: 0.5em;
+  margin: 0 0 0.142857143em;
+  border-bottom: 2px solid #4085ae;
+  transition:
+    color 0.45s ease,
+    border 0.45s ease;
+}
+.data-card h4 {
+  color: #000000;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  margin: 0 0 1.777777778em;
+  transition: color 0.45s ease;
+}
+.data-card p {
+  opacity: 0;
+  color: #ffffff;
+  font-weight: 600;
+  line-height: 1.8;
+  height: 7em;
+  word-break: break-all;
+  overflow-y: auto;
+  margin: 0 0 1.25em;
+  transform: translateY(-1em);
+  transition:
+    opacity 0.45s ease,
+    transform 0.5s ease;
+}
+.data-card .link-text {
+  display: block;
+  color: #4085ae;
+  font-size: 1.125em;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: auto 0 0;
+  transition: color 0.45s ease;
+}
+.data-card .link-text svg {
+  margin-left: 0.5em;
+  transition: transform 0.6s ease;
+}
+.data-card .link-text svg path {
+  transition: fill 0.45s ease;
+}
+.data-card:hover {
+  background-image: linear-gradient(to top, #538683, #71b3ae, #79c3b3);
+  transform: scale(1.02);
+}
+.data-card:hover h3 {
+  color: #ffffff;
+  border-bottom-color: #5aa1cb;
+}
+.data-card:hover h4 {
+  color: #ffffff;
+}
+.data-card:hover p {
+  opacity: 1;
+  transform: none;
+}
+.data-card:hover .link-text {
+  color: #ffffff;
+}
+.data-card:hover .link-text svg {
+  -webkit-animation: point 1.25s infinite alternate;
+  animation: point 1.25s infinite alternate;
+}
+.data-card:hover Button {
+  color: #ffffff;
+}
+
+.data-card:hover Button:hover {
+  background-color: #56a1a8;
+}
+
+.data-card:hover .link-text svg path {
+  fill: #ffffff;
+}
+
+@-webkit-keyframes point {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(0.125em);
+  }
+}
+
+@keyframes point {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(0.125em);
+  }
+}
